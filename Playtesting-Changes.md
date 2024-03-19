@@ -4,6 +4,6 @@ These changes are everything seen in the first release of the mod. While these c
 ## 5 Stars
 Dark Ifrit
 * Conversion of Magic (Passive)
- * Super Crush Cooldown Reduction 45s -> 35s
+  * Super Crush Cooldown Reduction 45s -> 35s
 * Super Crush
- * Ability Cooldown 3.25min -> 2.5min
+  * Ability Cooldown 3.25min -> 2.5min
