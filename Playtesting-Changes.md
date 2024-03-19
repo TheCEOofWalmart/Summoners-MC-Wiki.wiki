@@ -187,6 +187,11 @@ Fire Harpu
   * Strength Duration 30s -> 20s
   * Cooldown 2.5min -> 1.25min
 
+Water Pixie
+* Shooting Star
+  * Cooldown 2min -> 1.75min
+
+
 Wind Pixie
 * Pep Talk
   * Cooldown 2min -> 1min
