@@ -132,14 +132,43 @@ Dark Sylphid
 
 
 ## 3 Stars
-Water Fairy
-* Purify
-  * Effect added: Removes Poison and Wither
-  * Ability Cooldown 1.75min -> 1min
+Water Inugami
+* Counterattack
+  * Cooldown 2min -> 1min
+Wind Inugami
+* Smother
+  * Cooldown 1min -> 45s
+
+Light Inugami
+* Mobilize
+  * Cooldown 1.75min -> 1min
+
+Golem [Water/Fire/Dark]
+* Lava/Frost Blow
+  * Cooldown 3min -> 1.5min
+
+Fire Epikon Priest
+* Fanatic
+  * Cooldown 3min -> 2.25min
 
 Fire Griffon
 * Backlash
   * Effect changed: Grants Slowness 2 to all enemies -> Grants Slowness 2 to all enemies below 70% health and Slowness 1 to enemies above.
   * Slow Duration 3.5s -> 4s
   * Area of Effect Radius 8 -> 7
-  * Ability Cooldown 10s -> 30s
+  * Cooldown 10s -> 30s
+
+Water Fairy
+* Purify
+  * Effect added: Removes Poison and Wither
+  * Cooldown 1.75min -> 1min
+
+Fire Fairy
+* Arrow Attack
+  * Cooldown 1.5min -> 1min
+
+Wind Battle Mammoth
+* Echo of Earth
+  * Cooldown 2.25min -> 45s
+  * Speed Duration 40s -> 15s
+
