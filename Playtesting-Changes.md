@@ -61,6 +61,75 @@ Dark Archangel
 
 
 ## 4 Stars
+Onimusha [All]
+* User can no longer deal critical hits
+
+Water Onimusha
+* Undergo Hardship (Passive)
+  * Max Damage Stack 40% -> 50%
+  * Damage Decrease per Hit 5% -> 4%
+
+Fire Onimusha
+* Forestall (Passive)
+  * Max Damage 22% -> 34%
+
+Wind Onimusha
+* Calculated Sacrifice (Passive)
+  * Health Threshhold 60% -> 50%
+  * Extra Damage 45% -> 60%
+  * Regen Extra Damage 22% -> 30%
+
+Light Onimusha
+* Banging Head Against a Brick Wall (Passive)
+  * Max Damage Activation 3 -> 4
+* Ghost Slash (Special)
+  * Max Heal 75% -> 60%
+  * Damage Multiplier 25% -> 40%
+
+Dark Onimusha
+* Indominable (Passive)
+  * Attack reach will not decrease for 6 seconds after being attacked
+  * Added 35% extra damage while having reach
+
+Water Sky Dancer
+* Dance of Mirage
+  * Buff Duration Increase 50% -> 80%
+  * Max Buff Time 12min -> 6min
+  * Healing Amount 4 -> 6
+  * Cooldown 5min -> 3min
+
+Fire Sky Dancer
+* Pride Will Fall
+  * Cooldown 2min -> 1.75min
+
+Wind Sky Dancer
+* Fallen Blossoms
+  * Cooldown 3min -> 2min
+
+Light Sky Dancer
+* Charge Vitality
+  * Cooldown 3.25 -> 1.5min
+
+Dark Sky Dancer
+* Dagger of Grudge
+  * Cooldown 3min -> 2min
+
+Water Sylphid
+* Healing Breeze
+  * Cooldown 6min -> 3min
+
+Fire Sylphid
+* Fire Tornado
+  * Cooldown 3min -> 1.5min
+
+Light Sylphid
+* Blessing of the Wind
+  * Cooldown 2.5min -> 1.5min
+
+Dark Sylphid
+* Dark Recovery
+  * Cooldown 4.5min -> 2.5min
+
 
 ## 3 Stars
 Water Fairy
