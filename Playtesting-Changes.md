@@ -1,6 +1,8 @@
 # Important Note
 These changes are everything seen in the first release of the mod. While these changes happened before the initial release, I felt like making a comprehensive list detailing where all the abilities of monsters settled in the end so my thought process for some of these changes can be saved for archival reasons.
 
+I heavily overestimated how impactful healing abilities would be, and gave too much thought to damage potential, giving a lot of single target abilities a lot longer cooldowns then they needed.
+
 ## 5 Stars
 Dragon Knight [Wind/Dark]
 * Torrent
