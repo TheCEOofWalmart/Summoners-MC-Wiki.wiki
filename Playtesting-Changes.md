@@ -15,6 +15,7 @@ Water Fairy
 * Purify
   * Effect added: Removes Poison and Wither
   * Ability Cooldown 1.75min -> 1min
+
 Fire Griffon
 * Backlash
   * Effect changed: Grants Slowness 2 to all enemies -> Grants Slowness 2 to all enemies below 70% health and Slowness 1 to enemies above.
