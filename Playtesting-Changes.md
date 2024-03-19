@@ -7,3 +7,13 @@ Dark Ifrit
   * Super Crush Cooldown Reduction 45s -> 35s
 * Super Crush
   * Ability Cooldown 3.25min -> 2.5min
+
+## 4 Stars
+
+## 3 Stars
+Fire Griffon
+* Backlash
+  * Effect changed: Grants Slowness 2 to all enemies -> Grants Slowness 2 to all enemies below 70% health and Slowness 1 to enemies above.
+  * Slow Duration 3.5s -> 4s
+  * Area of Effect Radius 8 -> 7
+  * Ability Cooldown 10s -> 30s
