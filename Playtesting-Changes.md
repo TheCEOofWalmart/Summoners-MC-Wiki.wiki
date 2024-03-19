@@ -172,6 +172,11 @@ Wind Battle Mammoth
   * Cooldown 2.25min -> 45s
   * Speed Duration 40s -> 15s
 
+Dark Battle Mammoth
+* Hell Stomp
+  * Cooldown 2min -> 1.5min
+
+
 ## 2 Stars
 Fire Hellhound
 * Begin Hunt
