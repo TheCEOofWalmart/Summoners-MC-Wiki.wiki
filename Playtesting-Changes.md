@@ -172,3 +172,32 @@ Wind Battle Mammoth
   * Cooldown 2.25min -> 45s
   * Speed Duration 40s -> 15s
 
+## 2 Stars
+Fire Hellhound
+* Begin Hunt
+  * Cooldown 2min -> 1.5min
+
+Fire Harpu
+* Fiery Dance
+  * Strength Duration 30s -> 20s
+  * Cooldown 2.5min -> 1.25min
+
+Wind Pixie
+* Pep Talk
+  * Cooldown 2min -> 1min
+
+Water Howl
+* Remove! Heal!
+  * Cooldown 3min -> 1min
+
+Fire Howl
+* Dispel! Attack!
+  * Cooldown 1.5min -> 40s
+
+Wind Howl
+* Attack! Heal!
+  * Cooldown 3min -> 1min
+
+Light Howl
+* Heal! Heal!
+  * Cooldown 5min -> 1.75min
