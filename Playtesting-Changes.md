@@ -1,7 +1,77 @@
 # Important Note
 These changes are everything seen in the first release of the mod. While these changes happened before the initial release, I felt like making a comprehensive list detailing where all the abilities of monsters settled in the end so my thought process for some of these changes can be saved for archival reasons.
 
-I heavily overestimated how impactful healing abilities would be, and gave too much thought to damage potential, giving a lot of single target abilities a lot longer cooldowns then they needed.
+# Tweaked Abilities
+This section contains all of the abilities that had more than just a cooldown reduction for their ability.
+
+## 5 Stars
+Wind Pioneer
+* Cycle of Lightning
+  * Strength Duration 1min -> 20sec
+  * Damage 12 -> 15
+  * Area of Effect Radius 6 -> 5
+  * Cooldown 3min -> 1.75min
+
+Light Archangel
+* Archangel’s Blessing
+  * Healing 5 -> 10
+  * Cooldown 4min -> 1.75min
+
+## 4 Stars
+Onimusha [All]
+* User can no longer deal critical hits
+
+Water Onimusha
+* Undergo Hardship (Passive)
+  * Damage Increase on Hit 10% -> 15%
+  * Max Damage Stack 40% -> 75%
+  * Damage Decrease per Hit 5% -> 7.5%
+
+Fire Onimusha
+* Forestall (Passive)
+  * Max Damage 22% -> 50%
+
+Wind Onimusha
+* Calculated Sacrifice (Passive)
+  * Health Threshhold 60% -> 50%
+  * Extra Damage 45% -> 110%
+  * Regen Extra Damage 22% -> 65%
+
+Light Onimusha
+* Banging Head Against a Brick Wall (Passive)
+  * Max Damage Activation 3 -> 4
+  * Ghost Slash (Special)
+  * Max Heal 75% -> 60%
+  * Damage Multiplier 25% -> 65%
+
+Dark Onimusha
+* Indominable (Passive)
+  * Attack reach will not decrease for 6 seconds after being attacked
+  * Added 50% extra damage while having reach
+
+Water Sky Dancer
+* Dance of Mirage
+  * Buff Duration Increase 50% -> 80%
+  * Max Buff Time 12min -> 6min
+  * Healing Amount 4 -> 6
+  * Cooldown 5min -> 3min
+
+## 3 Stars
+Fire Griffon
+* Backlash
+  * Effect changed: Grants Slowness 2 to all enemies -> Grants Slowness 2 to all enemies below 70% health and Slowness 1 to enemies above.
+  * Slow Duration 3.5s -> 4s
+  * Area of Effect Radius 8 -> 7
+  * Cooldown 10s -> 30s
+
+Water Fairy
+* Purify
+  * Effect added: Removes Poison and Wither
+  * Cooldown 1.75min -> 1min
+
+
+# Global Cooldown Reduction
+This section is solely to show the balance changes that revolved reducing the cooldowns of key abilities. I heavily overestimated how impactful healing abilities would be, and gave too much thought to damage potential, giving a lot of single target abilities a lot longer cooldowns then they needed. Balance notes that _only_ had cooldown reductions or effect duration changes due to the cooldown decrease will appear in this section.
 
 ## 5 Stars
 Dragon Knight [Wind/Dark]
@@ -31,10 +101,6 @@ Fire Pioneer
 * Sleeve Attack
   * Cooldown 2.25min -> 1min
 
-Wind Pioneer
-* Cycle of Lightning
-  * Cooldown 3min -> 1.75min
-
 Light Pioneer
 * Heavenly Protection
   * Cooldown 2.5min -> 2min
@@ -51,53 +117,12 @@ Fire Archangel
 * Sanctuary
   * Cooldown 1.5min -> 1min
 
-Light Archangel
-* Archangel’s Blessing
-  * Cooldown 4min -> 1.75min
-
 Dark Archangel
 * Punishment
   * Cooldown 1.75min -> 30s
 
 
 ## 4 Stars
-Onimusha [All]
-* User can no longer deal critical hits
-
-Water Onimusha
-* Undergo Hardship (Passive)
-  * Max Damage Stack 40% -> 50%
-  * Damage Decrease per Hit 5% -> 4%
-
-Fire Onimusha
-* Forestall (Passive)
-  * Max Damage 22% -> 34%
-
-Wind Onimusha
-* Calculated Sacrifice (Passive)
-  * Health Threshhold 60% -> 50%
-  * Extra Damage 45% -> 60%
-  * Regen Extra Damage 22% -> 30%
-
-Light Onimusha
-* Banging Head Against a Brick Wall (Passive)
-  * Max Damage Activation 3 -> 4
-* Ghost Slash (Special)
-  * Max Heal 75% -> 60%
-  * Damage Multiplier 25% -> 40%
-
-Dark Onimusha
-* Indominable (Passive)
-  * Attack reach will not decrease for 6 seconds after being attacked
-  * Added 35% extra damage while having reach
-
-Water Sky Dancer
-* Dance of Mirage
-  * Buff Duration Increase 50% -> 80%
-  * Max Buff Time 12min -> 6min
-  * Healing Amount 4 -> 6
-  * Cooldown 5min -> 3min
-
 Fire Sky Dancer
 * Pride Will Fall
   * Cooldown 2min -> 1.75min
@@ -135,6 +160,7 @@ Dark Sylphid
 Water Inugami
 * Counterattack
   * Cooldown 2min -> 1min
+
 Wind Inugami
 * Smother
   * Cooldown 1min -> 45s
@@ -150,18 +176,6 @@ Golem [Water/Fire/Dark]
 Fire Epikon Priest
 * Fanatic
   * Cooldown 3min -> 2.25min
-
-Fire Griffon
-* Backlash
-  * Effect changed: Grants Slowness 2 to all enemies -> Grants Slowness 2 to all enemies below 70% health and Slowness 1 to enemies above.
-  * Slow Duration 3.5s -> 4s
-  * Area of Effect Radius 8 -> 7
-  * Cooldown 10s -> 30s
-
-Water Fairy
-* Purify
-  * Effect added: Removes Poison and Wither
-  * Cooldown 1.75min -> 1min
 
 Fire Fairy
 * Arrow Attack
@@ -190,7 +204,6 @@ Fire Harpu
 Water Pixie
 * Shooting Star
   * Cooldown 2min -> 1.75min
-
 
 Wind Pixie
 * Pep Talk
