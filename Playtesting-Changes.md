@@ -56,6 +56,13 @@ Water Sky Dancer
   * Healing Amount 4 -> 6
   * Cooldown 5min -> 3min
 
+Water Sylph
+* Hailstorm
+  * Slowness Duration 10s -> 4s
+  * Area of Effect Radius 10 -> 8
+  * Cooldown 30s -> 50s
+
+
 ## 3 Stars
 Fire Griffon
 * Backlash
