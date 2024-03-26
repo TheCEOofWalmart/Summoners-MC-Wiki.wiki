@@ -62,6 +62,12 @@ Water Sylph
   * Area of Effect Radius 10 -> 8
   * Cooldown 30s -> 50s
 
+Light Sylphid
+* Blessing of the Wind
+  * Healing 4 -> 7
+  * Cooldown 2.5min -> 1.5min
+
+
 
 ## 3 Stars
 Fire Griffon
@@ -153,10 +159,6 @@ Water Sylphid
 Fire Sylphid
 * Fire Tornado
   * Cooldown 3min -> 1.5min
-
-Light Sylphid
-* Blessing of the Wind
-  * Cooldown 2.5min -> 1.5min
 
 Dark Sylphid
 * Dark Recovery
