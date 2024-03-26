@@ -191,6 +191,12 @@ Fire Fairy
 * Arrow Attack
   * Cooldown 1.5min -> 1min
 
+Fire Epikon Priest
+* Fanatic
+  * Immunity Duration 1min -> 35s
+  * Cooldown 2.25min -> 1.75min
+
+
 Wind Battle Mammoth
 * Echo of Earth
   * Cooldown 2.25min -> 45s
