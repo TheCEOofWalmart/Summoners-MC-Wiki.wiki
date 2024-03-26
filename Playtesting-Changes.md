@@ -79,6 +79,7 @@ Fire Griffon
 
 Water Fairy
 * Purify
+  * Healing 4 -> 5
   * Effect added: Removes Poison and Wither
   * Cooldown 1.75min -> 1min
 
