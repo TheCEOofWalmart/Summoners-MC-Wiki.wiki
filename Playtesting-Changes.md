@@ -72,8 +72,6 @@ Light Sylphid
   * Healing 4 -> 7
   * Cooldown 2.5min -> 1.5min
 
-
-
 ## 3 Stars
 Fire Griffon
 * Backlash
@@ -87,6 +85,12 @@ Water Fairy
   * Healing 4 -> 5
   * Effect added: Removes Poison and Wither
   * Cooldown 1.75min -> 1min
+
+Light Fairy
+* Holy Shield
+  * Invincibility Duration 12s -> 15s
+  * Cooldown 2.25min -> 1.25min
+
 
 
 # Global Cooldown Reduction
