@@ -62,6 +62,11 @@ Water Sylph
   * Area of Effect Radius 10 -> 8
   * Cooldown 30s -> 50s
 
+Dark Sylph
+* Nightfall
+  * Cooldown 40s -> 1.25min
+
+
 Light Sylphid
 * Blessing of the Wind
   * Healing 4 -> 7
