@@ -39,7 +39,7 @@ Wind Onimusha
 * Calculated Sacrifice (Passive)
   * Health Threshhold 60% -> 50%
   * Extra Damage 45% -> 110%
-  * Regen Extra Damage 22% -> 65%
+  * Regen Extra Damage 22% -> 55%
 
 Light Onimusha
 * Banging Head Against a Brick Wall (Passive)
