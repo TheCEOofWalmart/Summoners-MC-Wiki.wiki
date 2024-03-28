@@ -84,6 +84,11 @@ Fire Griffon
   * Area of Effect Radius 8 -> 7
   * Cooldown 10s -> 30s
 
+Golem [Water/Fire]
+* Barrier (Passive)
+  * Health % Activation 40% -> 50%
+
+
 Water Fairy
 * Purify
   * Healing 4 -> 5
