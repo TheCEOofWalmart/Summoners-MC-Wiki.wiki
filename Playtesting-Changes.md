@@ -25,6 +25,7 @@ Onimusha [All]
 
 Water Onimusha
 * Undergo Hardship (Passive)
+  * Added Base 25% Damage Bonus
   * Damage Increase on Hit 10% -> 15%
   * Max Damage Stack 40% -> 75%
   * Damage Decrease per Hit 5% -> 7.5%
