@@ -19,13 +19,16 @@ Light Archangel
 
 ## 4 Stars
 Onimusha [All]
-* User can no longer deal critical hits
+* New FAMILY Passive: Twisted Power
+  * While this monster type is equipped, the user cannot land critical hits and the damage bonuses gained by this monster do not affect ranged attacks.
+
 
 Water Onimusha
 * Undergo Hardship (Passive)
   * Damage Increase on Hit 10% -> 15%
   * Max Damage Stack 40% -> 75%
   * Damage Decrease per Hit 5% -> 7.5%
+  * The user now gets a 2.5 second grace period after being hit where their damage bonus doesn't decrease.
 
 Fire Onimusha
 * Forestall (Passive)
@@ -46,7 +49,7 @@ Light Onimusha
 
 Dark Onimusha
 * Indominable (Passive)
-  * Attack reach will not decrease for 6 seconds after being attacked
+  * Attack reach will not decrease for 4 seconds after being attacked
   * Added 50% extra damage while having reach
 
 Water Sky Dancer
